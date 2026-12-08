@@ -4,6 +4,11 @@ TODO: Update the photos to show in-process assembly rather than zooming in on a 
 
 ## Assembly
 
+Laser-cut the baseplate and riser. Optionally, use paint to fill in the etched text before you peel off the paper mask.
+
+![Laser Acrylic, Masked](./Images/laser-01.jpg)
+![Laser Acrylic, Painted](./Images/laser-02.jpg)
+
 **Solder female headers onto Feather.** This can be made easier, with some extra-long straight headers, by using the breadboard: Put the extra long headers in the breadboard. Slot the female headers into those. Attach the Feather. Solder.
 
 **Attach Hardware.** Attach the rubber feet, risers, daughterboard, Feather, breadboard, and terminal strip.
